@@ -8,19 +8,19 @@
 
 ## Cloning The Repo
 
-#### Open VS and click on clone a repository in the top right
+Open VS and click on clone a repository in the top right
 <img src="https://github.com/IcyRelic/LethalMenu/assets/1262507/f8f9d65e-ff83-4a96-8374-b5e641de6c6c" width="600" />
 
-#### Enter the repository location as https://github.com/IcyRelic/LethalMenu.git and click clone
+Enter the repository location as https://github.com/IcyRelic/LethalMenu.git and click clone
 <img src="https://github.com/IcyRelic/LethalMenu/assets/1262507/a0b997e9-a927-426b-be97-d0a141b0cf03" width="600" />
 
-#### Adding the Dependencies
+## Adding the Dependencies
 * Copy 0Harmony.dll and Newtonsoft.Json.dll into the Resources folder
 * Create a folder in the Resources named BaseGame
 * Copy all your game dlls into that directory
 
-#### Building the dll
+## Building the dll
 ![image](https://github.com/IcyRelic/LethalMenu/assets/1262507/c8c2d0ba-6aba-4c10-978d-3ba0f82fa65b)
 
-#### Finished
+## Finished
 You can now take the compiled dll and replace your old dll in your LethalMenu folder
