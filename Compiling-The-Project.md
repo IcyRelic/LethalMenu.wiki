@@ -28,4 +28,4 @@ Enter the repository location as https://github.com/IcyRelic/LethalMenu.git and 
 You can now take the compiled dll and replace your old dll in your LethalMenu folder
 
 # Tutorial Video
-[!(https://img.youtube.com/vi/9j_okrjaq0/0.jpg)](https://www.youtube.com/watch?v=-9j_okrjaq0)
+[https://www.youtube.com/watch?v=-9j_okrjaq0](https://www.youtube.com/watch?v=-9j_okrjaq0)
