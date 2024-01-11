@@ -9,9 +9,11 @@
 ## Cloning The Repo
 
 Open VS and click on clone a repository in the top right
+
 <img src="https://github.com/IcyRelic/LethalMenu/assets/1262507/f8f9d65e-ff83-4a96-8374-b5e641de6c6c" width="600" />
 
 Enter the repository location as https://github.com/IcyRelic/LethalMenu.git and click clone
+
 <img src="https://github.com/IcyRelic/LethalMenu/assets/1262507/a0b997e9-a927-426b-be97-d0a141b0cf03" width="600" />
 
 ## Adding the Dependencies
@@ -24,3 +26,6 @@ Enter the repository location as https://github.com/IcyRelic/LethalMenu.git and 
 
 ## Finished
 You can now take the compiled dll and replace your old dll in your LethalMenu folder
+
+# Tutorial Video
+[!(https://img.youtube.com/vi/9j_okrjaq0/0.jpg)](https://www.youtube.com/watch?v=-9j_okrjaq0)
