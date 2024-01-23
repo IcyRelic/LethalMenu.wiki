@@ -5,6 +5,7 @@
 * [Harmony](https://github.com/pardeike/Harmony/releases/tag/v2.2.2.0) - Use the one from net475 folder
 * [Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json/releases/tag/13.0.3) - Use the one from the net45 folder
 * [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472)
+* [.Net 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 ## Cloning The Repo
 
